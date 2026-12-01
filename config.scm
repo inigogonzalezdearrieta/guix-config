@@ -16,6 +16,7 @@
   (keyboard-layout (keyboard-layout "es"))
   (host-name "U108557")
   (kernel linux-debian)
+  (kernel-arguments (cons "preempt=full" %default-kernel-arguments))
 
   ;; The list of user accounts ('root' is implicit).
   (users (cons* (user-account
